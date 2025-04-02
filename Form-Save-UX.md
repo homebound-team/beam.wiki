@@ -8,6 +8,8 @@ Information that we have:
 * Is the form valid?
   * Are there "hidden errors" (i.e. Last Name is required, but the user hasn't touched the Last Name field yet)
   * Are there "visible errors" (i.e. First Name is required, and we're showing the `Required` error message)
+* Is the entity new?
+  * Or being duplicated
 
 Approaches:
 
