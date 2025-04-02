@@ -1,11 +1,11 @@
 
 Approaches:
 
-a. Enable when `valid`
+* a) Enable when `valid`
    * Pro: Simple, what many BP forms due today (copy/pasted)
    * Con: Shows enabled when there are not changes 
    * Con: Because we only show errors on touched fields, the user might see "Save is disabled" even when there are no red errors on the screen (although they would probably see `*` for required fields) 
-b. Enable whenever `dirty`, even if valid
+* b) Enable whenever `dirty`, even if valid
    * Pro: Only enables when changes to save
    * Con: Shows enabled even when they are visible & invisible validation errors
 
