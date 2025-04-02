@@ -1,8 +1,10 @@
-Question:
+## Question
 
-When should are Save buttons enable/disable?
+When should our Save buttons enable/disable?
 
-Information that we have:
+## Available Information
+
+The form logic has access to:
 
 * Is the form dirty?
 * Is the form valid?
@@ -11,7 +13,7 @@ Information that we have:
 * Is the entity new?
   * Or being duplicated
 
-Approaches:
+## Approaches
 
 * a) Enable when `valid`
    * Pro: Simple, what many BP forms due today (copy/pasted)
@@ -23,7 +25,7 @@ Approaches:
 * c) Enable whenever `valid && dirty`
    * Con: Stays disabled when there is a "hidden error", potentially confusing the user about "why is this save disabled"
 
-Scenarios:
+## Scenarios
 
 1. A new form (creating author), that is totally empty
   * Currently we do not show validation errors until fields are touched, so likely invalid but no errors showing
