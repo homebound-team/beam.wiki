@@ -15,8 +15,9 @@ The form logic has access to:
 
 ## Approaches
 
-* a) Enable whenever `dirty`, even if invalid (current behavior)
+* a) Enable whenever `dirty` (or new), even if invalid (current behavior)
    * Pro: Only enables when changes to save
+   * Pro: Allows the user to hit submit early & show the invisible errors 
    * Con: Shows enabled even when they are visible & invisible validation errors
 * b) Enable when `valid`
    * Pro: Simple, what many BP forms due today (copy/pasted)
