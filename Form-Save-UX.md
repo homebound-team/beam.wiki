@@ -15,13 +15,13 @@ The form logic has access to:
 
 ## Approaches
 
-* a) Enable when `valid`
+* a) Enable whenever `dirty`, even if invalid (current behavior)
+   * Pro: Only enables when changes to save
+   * Con: Shows enabled even when they are visible & invisible validation errors
+* b) Enable when `valid`
    * Pro: Simple, what many BP forms due today (copy/pasted)
    * Con: Shows enabled when there are no changes (clicking save won't do anything)
    * Con: Because we only show errors on touched fields, the user might see "Save is disabled" even when there are no red errors on the screen (although they would probably see `*` for required fields) 
-* b) Enable whenever `dirty`, even if invalid
-   * Pro: Only enables when changes to save
-   * Con: Shows enabled even when they are visible & invisible validation errors
 * c) Enable whenever `valid && dirty`
    * Con: Stays disabled when there is a "hidden error", potentially confusing the user about "why is this save disabled"
 
